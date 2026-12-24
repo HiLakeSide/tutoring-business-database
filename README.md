@@ -13,8 +13,8 @@ The database tracks families, students, tutors, session scheduling, attendance, 
 
 ## Design
 
-- **ER diagram:** [`erd/FinalProject_ERDiagram.pdf`](erd/FinalProject_ERDiagram.pdf)
-- **Schema diagram:** [`schema/Final_Project_Schema_Diagram.pdf`](schema/Final_Project_Schema_Diagram.pdf)
+- **ER diagram:** [`ERD/TutoringERD.pdf`](ERD/TutoringERD.pdf)
+- **Schema diagram:** [`Schema/TutoringSchema.pdf`](Schema/TutoringSchema.pdf)
 
 ### SQL version (8 tables)
 
@@ -70,18 +70,18 @@ usually read together as a whole.
 
 **SQL**
 
-1. Run `sql/create_tables.sql` to create the tables.
-2. Run `sql/insert_sample_data.sql` to load the sample data. The scripts must run in this order because of the foreign keys.
+1. Run `SQL/create_tables.sql` to create the tables.
+2. Run `SQL/insert_sample_data.sql` to load the sample data. The scripts must run in this order because of the foreign keys.
 
 **MongoDB**
 
 1. Create a database named `Tutoring`.
-2. Import each file in `mongodb/` into the collection of the same name, either with MongoDB Compass (Add Data, then Import JSON file) or from the command line:
+2. Import each file in `MongoDB/` into the collection of the same name, either with MongoDB Compass (Add Data, then Import JSON file) or from the command line:
 
 ```
-mongoimport --db Tutoring --collection parents --file mongodb/Tutoring.parents.json --jsonArray
-mongoimport --db Tutoring --collection students --file mongodb/Tutoring.students.json --jsonArray
-mongoimport --db Tutoring --collection staff --file mongodb/Tutoring.staff.json --jsonArray
+mongoimport --db Tutoring --collection parents --file MongoDB//Tutoring.parents.json --jsonArray
+mongoimport --db Tutoring --collection students --file MongoDB//Tutoring.students.json --jsonArray
+mongoimport --db Tutoring --collection staff --file MongoDB//Tutoring.staff.json --jsonArray
 ```
 
 ## Sample queries
@@ -141,7 +141,7 @@ db.parents.aggregate([
 
 ## Tools used
 
-PHPMyAdmin, MongoDB, Draw.io
+MySQL (phpMyAdmin), MongoDB, Draw.io
 
 ## Notes and future improvements
 
