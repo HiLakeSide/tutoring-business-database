@@ -1,0 +1,140 @@
+[{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42e8"
+  },
+  "p_id": 1,
+  "pname": "John Doe",
+  "phone_num": "555-0101",
+  "address": "123 Elm St",
+  "membership": {
+    "tier_name": "Gold",
+    "total_sessions_allowed": 24,
+    "price": 1200
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42e9"
+  },
+  "p_id": 2,
+  "pname": "Jane Smith",
+  "phone_num": "555-0202",
+  "address": "456 Oak Ave",
+  "membership": {
+    "tier_name": "Silver",
+    "total_sessions_allowed": 12,
+    "price": 650
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42ea"
+  },
+  "p_id": 3,
+  "pname": "Mike Johnson",
+  "phone_num": "555-0303",
+  "address": "789 Pine Ln",
+  "membership": {
+    "tier_name": "Bronze",
+    "total_sessions_allowed": 8,
+    "price": 400
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42eb"
+  },
+  "p_id": 4,
+  "pname": "Emily Brown",
+  "phone_num": "555-0404",
+  "address": "321 Maple Dr",
+  "membership": {
+    "tier_name": "Gold",
+    "total_sessions_allowed": 24,
+    "price": 1200
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42ec"
+  },
+  "p_id": 5,
+  "pname": "David Wilson",
+  "phone_num": "555-0505",
+  "address": "654 Birch Rd",
+  "membership": {
+    "tier_name": "Silver",
+    "total_sessions_allowed": 12,
+    "price": 650
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42ed"
+  },
+  "p_id": 6,
+  "pname": "Sarah Davis",
+  "phone_num": "555-0606",
+  "address": "987 Cedar Ct",
+  "membership": {
+    "tier_name": "Bronze",
+    "total_sessions_allowed": 8,
+    "price": 400
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42ee"
+  },
+  "p_id": 7,
+  "pname": "Robert Miller",
+  "phone_num": "555-0707",
+  "address": "147 Spruce Way",
+  "membership": {
+    "tier_name": "Gold",
+    "total_sessions_allowed": 24,
+    "price": 1200
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42ef"
+  },
+  "p_id": 8,
+  "pname": "Lisa Taylor",
+  "phone_num": "555-0808",
+  "address": "258 Willow Pl",
+  "membership": {
+    "tier_name": "Silver",
+    "total_sessions_allowed": 12,
+    "price": 650
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42f0"
+  },
+  "p_id": 9,
+  "pname": "James Anderson",
+  "phone_num": "555-0909",
+  "address": "369 Ash Blvd",
+  "membership": {
+    "tier_name": "Bronze",
+    "total_sessions_allowed": 8,
+    "price": 400
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1a0584fd51a92bbdee42f1"
+  },
+  "p_id": 10,
+  "pname": "Karen Thomas",
+  "phone_num": "555-1010",
+  "address": "741 Chestnut St",
+  "membership": {
+    "tier_name": "Gold",
+    "total_sessions_allowed": 24,
+    "price": 1200
+  }
+}]

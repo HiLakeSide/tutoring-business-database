@@ -1,0 +1,289 @@
+[
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42f2"
+    },
+    "s_id": 101,
+    "p_id": 1,
+    "name": "Little Johnny Doe",
+    "birthdate": "2015-04-12",
+    "grade_level": "4th",
+    "appointments": [
+      {
+        "app_id": 301,
+        "date": "2024-03-04",
+        "time_slot": "Morning",
+        "subject": "Math",
+        "tutor": {
+          "staff_id": 201,
+          "name": "Alice Johnson"
+        },
+        "attendance": {
+          "checkin": "08:55",
+          "checkout": "10:00"
+        },
+        "performance": {
+          "rating": 4
+        }
+      },
+      {
+        "app_id": 302,
+        "date": "2024-03-04",
+        "time_slot": "Afternoon",
+        "subject": "English",
+        "tutor": {
+          "staff_id": 202,
+          "name": "Bob Williams"
+        },
+        "attendance": {
+          "checkin": "13:00",
+          "checkout": "14:00"
+        },
+        "performance": {
+          "rating": 2
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42f3"
+    },
+    "s_id": 102,
+    "p_id": 2,
+    "name": "Tommy Smith",
+    "birthdate": "2014-01-05",
+    "grade_level": "5th",
+    "appointments": [
+      {
+        "app_id": 303,
+        "date": "2024-03-04",
+        "time_slot": "Morning",
+        "subject": "Math",
+        "tutor": {
+          "staff_id": 205,
+          "name": "Evan Wright"
+        },
+        "attendance": {
+          "checkin": "08:58",
+          "checkout": "10:00"
+        },
+        "performance": {
+          "rating": 5
+        }
+      },
+      {
+        "app_id": 304,
+        "date": "2024-03-04",
+        "time_slot": "Afternoon",
+        "subject": "English",
+        "tutor": {
+          "staff_id": 206,
+          "name": "Fiona Gallagher"
+        },
+        "attendance": {
+          "checkin": "13:05",
+          "checkout": "14:00"
+        },
+        "performance": {
+          "rating": 4
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42f4"
+    },
+    "s_id": 103,
+    "p_id": 3,
+    "name": "Emma Johnson",
+    "birthdate": "2012-09-18",
+    "grade_level": "6th",
+    "appointments": [
+      {
+        "app_id": 305,
+        "date": "2024-03-05",
+        "time_slot": "Morning",
+        "subject": "Science",
+        "tutor": {
+          "staff_id": 203,
+          "name": "Charlie Brown"
+        },
+        "attendance": {
+          "checkin": "08:50",
+          "checkout": "10:00"
+        },
+        "performance": {
+          "rating": 3
+        }
+      },
+      {
+        "app_id": 306,
+        "date": "2024-03-05",
+        "time_slot": "Afternoon",
+        "subject": "History",
+        "tutor": {
+          "staff_id": 204,
+          "name": "Diana Prince"
+        },
+        "attendance": {
+          "checkin": "13:02",
+          "checkout": "14:00"
+        },
+        "performance": {
+          "rating": 5
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42f5"
+    },
+    "s_id": 104,
+    "p_id": 4,
+    "name": "Lucas Brown",
+    "birthdate": "2016-11-22",
+    "grade_level": "2nd",
+    "appointments": [
+      {
+        "app_id": 307,
+        "date": "2024-03-05",
+        "time_slot": "Morning",
+        "subject": "Math",
+        "tutor": {
+          "staff_id": 201,
+          "name": "Alice Johnson"
+        },
+        "attendance": {
+          "checkin": "08:59",
+          "checkout": "10:00"
+        },
+        "performance": {
+          "rating": 2
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42f6"
+    },
+    "s_id": 105,
+    "p_id": 5,
+    "name": "Olivia Wilson",
+    "birthdate": "2011-03-30",
+    "grade_level": "7th",
+    "appointments": [
+      {
+        "app_id": 308,
+        "date": "2024-03-06",
+        "time_slot": "Morning",
+        "subject": "Math",
+        "tutor": {
+          "staff_id": 205,
+          "name": "Evan Wright"
+        },
+        "attendance": {
+          "checkin": "08:55",
+          "checkout": "10:00"
+        },
+        "performance": {
+          "rating": 4
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42f7"
+    },
+    "s_id": 106,
+    "p_id": 6,
+    "name": "Liam Davis",
+    "birthdate": "2015-07-14",
+    "grade_level": "4th",
+    "appointments": [
+      {
+        "app_id": 309,
+        "date": "2024-03-06",
+        "time_slot": "Afternoon",
+        "subject": "English",
+        "tutor": {
+          "staff_id": 206,
+          "name": "Fiona Gallagher"
+        },
+        "attendance": {
+          "checkin": "13:01",
+          "checkout": "14:00"
+        },
+        "performance": {
+          "rating": 3
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42f8"
+    },
+    "s_id": 107,
+    "p_id": 7,
+    "name": "Sophia Miller",
+    "birthdate": "2013-12-08",
+    "grade_level": "5th",
+    "appointments": [
+      {
+        "app_id": 310,
+        "date": "2024-03-07",
+        "time_slot": "Morning",
+        "subject": "Science",
+        "tutor": {
+          "staff_id": 207,
+          "name": "George Clark"
+        },
+        "attendance": {
+          "checkin": "08:57",
+          "checkout": "10:00"
+        },
+        "performance": {
+          "rating": 1
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42f9"
+    },
+    "s_id": 108,
+    "p_id": 8,
+    "name": "Noah Taylor",
+    "birthdate": "2010-05-25",
+    "grade_level": "8th",
+    "appointments": []
+  },
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42fa"
+    },
+    "s_id": 109,
+    "p_id": 9,
+    "name": "Ava Anderson",
+    "birthdate": "2014-10-02",
+    "grade_level": "5th",
+    "appointments": []
+  },
+  {
+    "_id": {
+      "$oid": "6b1a05abfd51a92bbdee42fb"
+    },
+    "s_id": 110,
+    "p_id": 10,
+    "name": "Ethan Thomas",
+    "birthdate": "2012-02-17",
+    "grade_level": "6th",
+    "appointments": []
+  }
+]

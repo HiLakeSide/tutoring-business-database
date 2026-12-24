@@ -1,0 +1,192 @@
+[{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee42fc"
+  },
+  "staff_id": 201,
+  "name": "Alice Johnson",
+  "title": "Math Tutor",
+  "salary": 45000,
+  "subjects": [
+    "Math"
+  ],
+  "grade_levels_taught": [
+    "4th",
+    "5th",
+    "6th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee42fd"
+  },
+  "staff_id": 202,
+  "name": "Bob Williams",
+  "title": "English Tutor",
+  "salary": 42000,
+  "subjects": [
+    "English"
+  ],
+  "grade_levels_taught": [
+    "4th",
+    "5th",
+    "6th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee42fe"
+  },
+  "staff_id": 203,
+  "name": "Charlie Brown",
+  "title": "Science Tutor",
+  "salary": 46000,
+  "subjects": [
+    "Science"
+  ],
+  "grade_levels_taught": [
+    "6th",
+    "7th",
+    "8th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee42ff"
+  },
+  "staff_id": 204,
+  "name": "Diana Prince",
+  "title": "History Tutor",
+  "salary": 41000,
+  "subjects": [
+    "History"
+  ],
+  "grade_levels_taught": [
+    "5th",
+    "6th",
+    "7th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee4300"
+  },
+  "staff_id": 205,
+  "name": "Evan Wright",
+  "title": "Math Tutor",
+  "salary": 44000,
+  "subjects": [
+    "Math"
+  ],
+  "grade_levels_taught": [
+    "7th",
+    "8th",
+    "9th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee4301"
+  },
+  "staff_id": 206,
+  "name": "Fiona Gallagher",
+  "title": "English Tutor",
+  "salary": 43000,
+  "subjects": [
+    "English"
+  ],
+  "grade_levels_taught": [
+    "6th",
+    "7th",
+    "8th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee4302"
+  },
+  "staff_id": 207,
+  "name": "George Clark",
+  "title": "Science Tutor",
+  "salary": 45000,
+  "subjects": [
+    "Science"
+  ],
+  "grade_levels_taught": [
+    "8th",
+    "9th",
+    "10th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee4303"
+  },
+  "staff_id": 208,
+  "name": "Hannah Abbott",
+  "title": "History Tutor",
+  "salary": 40000,
+  "subjects": [
+    "History"
+  ],
+  "grade_levels_taught": [
+    "4th",
+    "5th",
+    "6th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee4304"
+  },
+  "staff_id": 209,
+  "name": "Ian Malcolm",
+  "title": "Math Tutor",
+  "salary": 48000,
+  "subjects": [
+    "Math"
+  ],
+  "grade_levels_taught": [
+    "9th",
+    "10th",
+    "11th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee4305"
+  },
+  "staff_id": 210,
+  "name": "Julia Child",
+  "title": "English Tutor",
+  "salary": 42000,
+  "subjects": [
+    "English"
+  ],
+  "grade_levels_taught": [
+    "5th",
+    "6th",
+    "7th"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee4306"
+  },
+  "staff_id": 211,
+  "name": "Kevin Malone",
+  "title": "Receptionist",
+  "salary": 35000,
+  "subjects": [],
+  "grade_levels_taught": []
+},
+{
+  "_id": {
+    "$oid": "6b1a05d4fd51a92bbdee4307"
+  },
+  "staff_id": 212,
+  "name": "Linda Belcher",
+  "title": "Manager",
+  "salary": 55000,
+  "subjects": [],
+  "grade_levels_taught": []
+}]
